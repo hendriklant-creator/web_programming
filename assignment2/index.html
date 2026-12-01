@@ -3,71 +3,170 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hendrik Lantin</title>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <meta name="description" content="Hendrik Lantin - my portfolio of art projects and games">
+    <meta name="author" content="Hendrik Lantin">
+    <title>four doors - Hendrik Lantin</title>
     <link href="style.css" rel="stylesheet">
 </head>
-<body>
-    <nav class="navbar">
-        <a href="#" class="logo">Hendrik Lantin</a>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#shows">Shows</a></li>
-            <li><a href="#photos">Photos</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+<body id="top">
 
-    <header class="hero">
-        <div class="hero-text">
-            <h1>Hendrik Lantin</h1>
-            <p>Solo concert coming soon</p>
-            <a href="#shows" class="btn">Shows</a>
-        </div>
+    <header>
+        <marquee>under construction forever *** four doors from my game *** art projects and games only *** no band promo here ***</marquee>
+        <h1>Hendrik Lantin</h1>
+        <p>my portfolio of things I made: games, videos and websites</p>
     </header>
 
     <main>
-        <section id="about" class="about">
-            <img src="../images/hendrik2.jpg" alt="Hendrik Lantin with a guitar">
-            <div class="about-text">
-                <h2>About</h2>
-                <p>I'm Hendrik, a musician. Most of the time I play with my band, but now I'm also starting to play solo.</p>
-                <p>Here you can find my music, my upcoming shows and all my socials.</p>
+
+        <!-- state 1: what you see when you open the page -->
+        <section id="doors">
+            <h2>pick a door</h2>
+            <p>These are four of the doors from the village in my game. Move your mouse over a door to look inside, click it to go in.</p>
+
+            <div class="door-row">
+                <a href="#game" class="door" id="door1" title="door 1: the game">
+                    <span class="door-number">1</span>
+                    <img src="doors/door1.png" alt="painted door that says SPINES 1">
+                </a>
+                <a href="#reckoner" class="door" id="door2" title="door 2: the Reckoner">
+                    <span class="door-number">2</span>
+                    <img src="doors/door2.png" alt="painted door that says NERD 2">
+                </a>
+                <a href="#essays" class="door" id="door3" title="door 3: video essays">
+                    <span class="door-number">3</span>
+                    <img src="doors/door3.png" alt="painted door that says WEIRD 3">
+                </a>
+                <a href="#fias" class="door" id="door4" title="door 4: a website">
+                    <span class="door-number">4</span>
+                    <img src="doors/door4.png" alt="painted door that says DJ DROP">
+                </a>
             </div>
+
+            <p class="small">I painted the door textures myself (mostly in Paint and Figma) for <i>The Eternal Malice and Mercenary Work</i>.</p>
         </section>
 
-        <section id="shows">
-            <h2>Shows</h2>
-            <div class="show">
-                <span class="date">Coming soon</span>
-                <span>Solo Concert</span>
-                <span>TBA</span>
-            </div>
-        </section>
+        <!-- state 2: the rooms behind the doors -->
+        <section id="game" class="room">
+            <h2>door 1: The Eternal Malice and Mercenary Work</h2>
+            <p class="info">game / Python + Ursina / July - September 2026</p>
 
-        <section id="photos">
-            <h2>Photos</h2>
-            <div class="gallery">
-                <img src="../images/hendrik3.jpg" alt="Hendrik Lantin singing at a Halloween show">
-                <img src="../images/hendrik4.jpg" alt="Hendrik Lantin singing live">
-                <img src="../images/hendrik5.jpg" alt="Hendrik Lantin singing close up">
-            </div>
-        </section>
+            <video controls width="640" poster="images/game1.jpg">
+                <source src="media/trailer.mp4" type="video/mp4">
+            </video>
 
-        <section id="contact">
-            <h2>Follow / Contact</h2>
-            <ul class="socials">
-                <li><a href="#">Instagram</a></li>
-                <li><a href="#">Spotify</a></li>
-                <li><a href="#">YouTube</a></li>
-                <li><a href="#">Booking</a></li>
+            <p>A first person game about late-stage capitalism. You live in a village of soviet houses and the only way to get your own place is to do horrible jobs for your handler. It is inspired by <b>Cruelty Squad</b> and its crazy textures.</p>
+            <ul>
+                <li>five doors you can open and go inside (four of them are at the top of this page)</li>
+                <li>39 people walking around that you can talk to</li>
+                <li>the real DOOM E1M1 map rebuilt inside the game</li>
+                <li>adverts that pop up and only go away in the pause menu</li>
+                <li>three endings</li>
             </ul>
+
+            <h3>adverts from the game</h3>
+            <div class="ads">
+                <img src="images/ad-subscription.jpg" alt="advert that says MONTHLY SUBSCRIPTION">
+                <img src="images/ad-rent.jpg" alt="late rent notice that says LOSER, PAY RENT NOW">
+                <img src="images/ad-dreamhouse.jpg" alt="advert that says DREAM HOUSE">
+                <img src="images/ad-watchtime.jpg" alt="advert that says WATCH TIME, the bends">
+                <img src="images/ad-perfectbody.jpg" alt="advert that says PERFECT BODY + SKIN 59 MONEY">
+                <img src="images/ad-spotify.jpg" alt="advert that says SPOTIFY 50 PER MONTH">
+            </div>
+
+            <p><a href="https://github.com/hendriklant-creator/Hendrik_Lantin_TheEternalMaliceAndMercenaryWork" target="_blank">play it / read the code on GitHub</a></p>
         </section>
+
+        <section id="reckoner" class="room">
+            <h2>door 2: the Reckoner</h2>
+            <p class="info">audio-visual piece / 5:48 / 2026</p>
+
+            <video controls width="480" poster="images/reckoner1.jpg">
+                <source src="media/reckoner.mp4" type="video/mp4">
+            </video>
+
+            <p>This started as a 5 minute assignment for an audio-visual class. Almost the whole thing is inspired by <i>In Rainbows</i> by Radiohead. It is all over the place and mostly me trying stuff out and seeing what works. There is something in it, but don't go looking for it, see what sticks.</p>
+            <p>This is the final version that I made for the exhibition, not the one on YouTube.</p>
+
+            <div class="stills">
+                <img src="images/reckoner2.jpg" alt="still from the Reckoner: a sign that says ARE YOU NOT">
+                <img src="images/reckoner3.jpg" alt="still from the Reckoner: an old TV in a wooden room">
+            </div>
+        </section>
+
+        <section id="essays" class="room">
+            <h2>door 3: video essays</h2>
+            <p class="info">YouTube / 2026</p>
+
+            <h3>i used to be a wizard.</h3>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/l0YNJ_nFtnQ" title="i used to be a wizard." frameborder="0" allowfullscreen></iframe>
+            <p>Started as a script and after many months turned into a video essay. The first time I used my own footage. The core idea came from the dialogue in <i>The Little Prince</i> (1979).</p>
+
+            <h3>the unthinkable scenario</h3>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/DNTSfk3xWGU" title="the unthinkable scenario" frameborder="0" allowfullscreen></iframe>
+            <p>A school assignment about the visuals of the post-apocalypse that turned into a mix of film and game aesthetics. Took me about a month.</p>
+
+            <h3>The Eerie Backstory of TikTok.com</h3>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/nEv6aHv-974" title="The Eerie Backstory of TikTok.com" frameborder="0" allowfullscreen></iframe>
+            <p>A video essay I made for digital ethnography research.</p>
+        </section>
+
+        <section id="fias" class="room">
+            <h2>door 4: a website for my band</h2>
+            <p class="info">flowerinastonefield.com / design + code / 2026</p>
+
+            <a href="https://flowerinastonefield.com/" target="_blank">
+                <img src="images/fias-site.jpg" alt="screenshot of the Flower in a Stonefield website with a warped psychedelic photo behind the logo" class="screenshot">
+            </a>
+
+            <p>This is the website I made for my band, but here it counts as a design project. The background is a warped photo that changes colour and glitches, there is a radio with 76 stations where most of them are hidden, and a TV where every video has its own channel.</p>
+            <p><a href="https://flowerinastonefield.com/" target="_blank">open the website</a></p>
+
+            <h3>short videos I edited</h3>
+            <div class="reels">
+                <video controls muted loop poster="images/gasoline-canvas.jpg">
+                    <source src="media/gasoline-canvas.mp4" type="video/mp4">
+                </video>
+                <video controls muted loop poster="images/the-sounds-are.jpg">
+                    <source src="media/the-sounds-are.mp4" type="video/mp4">
+                </video>
+                <video controls muted loop poster="images/teaser-2310.jpg">
+                    <source src="media/teaser-2310.mp4" type="video/mp4">
+                </video>
+                <video controls muted loop poster="images/new-one-live.jpg">
+                    <source src="media/new-one-live.mp4" type="video/mp4">
+                </video>
+            </div>
+        </section>
+
+        <!-- the end of the page is the start again -->
+        <section id="floor">
+            <h2>you hit the floor</h2>
+            <p>The doors are still here. Pick another one.</p>
+
+            <div class="door-row">
+                <a href="#game" class="door" id="door1b"><span class="door-number">1</span><img src="doors/door1.png" alt="door 1"></a>
+                <a href="#reckoner" class="door" id="door2b"><span class="door-number">2</span><img src="doors/door2.png" alt="door 2"></a>
+                <a href="#essays" class="door" id="door3b"><span class="door-number">3</span><img src="doors/door3.png" alt="door 3"></a>
+                <a href="#fias" class="door" id="door4b"><span class="door-number">4</span><img src="doors/door4.png" alt="door 4"></a>
+            </div>
+
+            <p><a href="#top" class="fall">or fall back up to the top &uarr;</a></p>
+        </section>
+
     </main>
 
+    <a href="#top" class="up">&uarr; top</a>
+
     <footer>
-        <p>Photos by Turtle and Kian</p>
-        <a href="../index.html">&larr; Back to home</a>
+        <p>
+            <a href="https://www.youtube.com/@hendriklantin" target="_blank">YouTube</a> |
+            <a href="https://www.instagram.com/hendrik_lantin/" target="_blank">Instagram</a> |
+            <a href="https://hendriklantin.neocities.org/" target="_blank">my old neocities page</a> |
+            <a href="https://github.com/hendriklant-creator" target="_blank">GitHub</a>
+        </p>
+        <p><a href="../index.html">&larr; back to home</a></p>
+        <small>made by hand in VS Code for Web Programming WiSe 2026. textures from my game</small>
     </footer>
+
 </body>
 </html>
